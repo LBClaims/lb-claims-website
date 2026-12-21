@@ -2,6 +2,6 @@
   <rect width="120" height="120" rx="10" fill="#142638"/>
   <path d="M18 63 L60 27 L102 63" fill="none" stroke="#c58c4b" stroke-width="7" stroke-linecap="square" stroke-linejoin="miter"/>
   <path d="M31 60 V91 H52" fill="none" stroke="#f5f2ec" stroke-width="6" stroke-linecap="square"/>
-  <path d="M69 60 V91 H89" fill="none" stroke="#f5f2ec" stroke-width="6" stroke-linecap="square"/>
+  <path d="M66 91 V60 H78 C91 60 91 75 78 75 H66 M78 75 C94 75 94 91 78 91 H66" fill="none" stroke="#f5f2ec" stroke-width="6" stroke-linecap="square"/>
   <path d="M60 27 V17" stroke="#f5f2ec" stroke-width="5"/>
 </svg>
